@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:context="
+      http://www.springframework.org/schema/context"
+      xmlns:p="http://www.springframework.org/schema/p"
+      xsi:schemaLocation="http://www.springframework.org/schema/beans
+       http://www.springframework.org/schema/beans/spring-beans.xsd
+       http://www.springframework.org/schema/context
+      http://www.springframework.org/schema/context/spring-context.xsd">
+      
+      <bean class="com.springproject.Student" id="student1" p:id="900" p:name="Serajuddin" p:address="Bihar" p:qualification="Engineer"/>
+      <bean class="com.springproject.Student" id="student2" p:id="100" p:name="Mohit" p:address="Kolkata" p:qualification="Doctor"/>
+      <bean class="com.springproject.Student" id="student3" p:id="250" p:name="Tabish" p:address="Pune" p:qualification="Pilot"/>
+      <bean class="com.springproject.Student" id="student4" p:id="400" p:name="Pratham" p:address="Mumbai" p:qualification="Advocate"/>
+
+        
+
+</beans>
+
